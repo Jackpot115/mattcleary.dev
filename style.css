@@ -344,6 +344,37 @@ nav {
   color: var(--muted);
   margin: -0.75rem 0 1.5rem;
 }
+.portfolio-bio {
+  max-width: 760px;
+  margin: -0.75rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.portfolio-subheading {
+  margin: 2.5rem 0 0.75rem;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-bottom: 0;
+}
+.skill-card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1.25rem;
+}
+.skill-card h2 {
+  font-size: 1rem;
+  margin-bottom: 0.45rem;
+}
+.skill-card p {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
@@ -391,6 +422,25 @@ nav {
 }
 .portfolio-card-content .position-desc {
   margin-bottom: 0.8rem;
+}
+.project-type {
+  color: var(--surface);
+  font-size: 0.76rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.55rem;
+}
+.project-reflection,
+.project-skills {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin-bottom: 0.55rem;
+}
+.project-reflection strong,
+.project-skills strong {
+  color: var(--border);
 }
 .portfolio-link {
   display: block;
