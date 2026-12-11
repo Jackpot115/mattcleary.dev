@@ -344,6 +344,18 @@ nav {
   color: var(--muted);
   margin: -0.75rem 0 1.5rem;
 }
+.portfolio-category {
+  margin-top: 2rem;
+}
+.portfolio-category-heading {
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 400;
+  color: var(--border);
+}
 .portfolio-bio {
   max-width: 760px;
   margin: -0.75rem 0 0;

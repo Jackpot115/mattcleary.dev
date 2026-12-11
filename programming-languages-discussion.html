@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programming Languages Comparison — Matt Cleary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="/">Matt Cleary</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="homelab.html">Homelab Project</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>Programming Languages Comparison</h1>
+      <p class="hero-sub">A comparison of machine, assembly, and high-level languages.</p>
+    </div>
+  </div>
+
+    <article class="document-slide">
+      <h2>Language Levels</h2>
+      <p>Machine language consists of binary code that executes directly in the CPU. It is the lowest level of programming language, is machine-dependent, and varies from one processor to another. Assembly language uses human-readable instructions or mnemonics that correspond to a particular processor's machine language. Assembly language is also low-level because it is closely related to machine language, although it is easier to write than machine language.</p>
+      <p>High-level programming languages use syntax similar to English. These languages are easier to read and can run on different computer platforms. They use compilation or interpretation to translate source code into machine code. However, translation and additional processing add overhead, so high-level languages generally run slower than machine language and assembly language.</p>
+    </article>
+
+    <article class="document-slide">
+      <h2>Speed, Memory, and Reliability</h2>
+      <p>Machine code and assembly run the fastest and use the least memory. The programmer controls every memory operation and instruction, but one mistake can crash a program or cause security vulnerabilities. High-level languages use interpreters or garbage collection, which adds overhead but manages memory automatically.</p>
+      <p>Compiled languages such as C and Rust come close to assembly speed. Modern compilers often outperform average hand-written assembly. Assembly remains best for firmware and bootloaders, where programs must be small and communicate directly with hardware. For most work, high-level languages are more efficient in terms of development time and reliability.</p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Matt Cleary
+  </footer>
+</body>
+</html>
