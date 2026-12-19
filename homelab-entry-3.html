@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entry #3 · 8.16.25 — Homelab Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="/">Matt Cleary</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="homelab.html">Homelab Project</a></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>Entry #3 · 8.16.25</h1>
+      <a class="btn btn-solid" href="homelab.html">All homelab entries</a>
+    </div>
+  </div>
+  <hr class="divider" />
+  <div class="section">
+    <div class="img-wrap">
+      <img src="optimized/IMG_5482.jpeg" alt="Homelab router and switch installation" />
+    </div>
+    <div class="summary">
+      <p>Shout out to:</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@Ardens.">Ardens</a> for the inspiration on what to self-host.</li>
+        <li><a href="https://www.youtube.com/@HardwareHaven">HardwareHaven</a> for helpful guides on how to find and salvage computers and hardware.</li>
+        <li><a href="https://www.youtube.com/channel/UCl2mFZoRqjw_ELax4Yisf6w">Louis Rossmann</a> for his incredible FUTO guide.</li>
+      </ul>
+      <p>If it weren't for these creators, I wouldn't have been able to build my homelab.</p>
+      <p>I took about a week doing research on what I could do to upgrade my already growing homelab. I discovered these YouTube channels and found inspiration through all of them.</p>
+      <p>I first went out and bought more ethernet cables for my network switch to add more ports for my devices. I also had a Raspberry Pi 5 laying around and learned from Louis Rossmann's FUTO guide that I could set it up to run Pi-hole, a network-wide ad blocker.</p>
+      <p>The Lenovo Mini PC continued running a Minecraft Paper server. I want to get mods running on it but need to learn how to get them working on a small device like the Mini PC.</p>
+      <p>Taking inspiration from HardwareHaven, I bought an HP Mini PC on eBay, upgraded the RAM to 8GB, made it a Ubuntu server, and installed Docker Compose. Some containers I set up to start:</p>
+      <ul>
+        <li>Home Assistant</li>
+        <li>Portainer</li>
+        <li>Uptime Kuma</li>
+      </ul>
+      <p>Lastly, I found a stand for my Lenovo Mini PC to keep it upright. Everything fit perfectly on top of the TrueNAS server. Things are going great!</p>
+    </div>
+  </div>
+  <footer>&copy; 2026 Matt Cleary</footer>
+  <dialog class="lightbox" aria-label="Enlarged image">
+    <button class="lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
+    <img class="lightbox-image" alt="" />
+  </dialog>
+  <script src="homelab-lightbox.js"></script>
+</body>
+</html>

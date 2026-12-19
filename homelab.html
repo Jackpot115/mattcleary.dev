@@ -3,14 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Homelab — Matt Cleary</title>
+  <title>Homelab Project — Matt Cleary</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script src="theme.js"></script>
 </head>
 <body>
-
   <nav>
     <a class="nav-logo" href="/">Matt Cleary</a>
     <ul class="nav-links">
@@ -23,294 +22,43 @@
   <div class="hero">
     <div class="hero-inner">
       <h1>Homelab Project</h1>
+      <p class="hero-sub">A documented journey of building and expanding my personal homelab.</p>
     </div>
   </div>
 
-  <hr class="divider" />
-
   <div class="section">
-    <p class="section-label">10.8.26</p>
-
-    <div class="summary">
-      <p>A lot happened to my homelab since my last post. I made some upgrades to my hardware, deployed some new applications, and made significant improvements
-        to my network.
-      </p>        
+    <p class="section-label">Entries · Newest to oldest</p>
+    <div class="positions">
+      <div class="position-card">
+        <div class="position-card-top"><span class="position-title">Entry #5 · 10.8.26</span></div>
+        <p class="position-desc">Hardware upgrades, Proxmox Backup Server, and new self-hosted applications.</p>
+        <a href="homelab-entry-5.html" class="btn btn-ghost">Read entry →</a>
       </div>
-
-    <div class="img-wrap">
-    <img src="optimized/IMG_1479.jpg" alt="TrueNAS OptiPlex Upgrade" />
-    </div>
-    <div class="image-row">
-      <div class="img-wrap">
-        <img src="optimized/IMG_2115.JPG" alt="TrueNAS OptiPlex Upgrade" />
+      <div class="position-card">
+        <div class="position-card-top"><span class="position-title">Entry #4 · 1.7.26</span></div>
+        <p class="position-desc">Remote access with a VPN, a Proxmox server, and an upgraded TrueNAS system.</p>
+        <a href="homelab-entry-4.html" class="btn btn-ghost">Read entry →</a>
       </div>
-      <div class="img-wrap">
-        <img src="optimized/IMG_2116.JPG" alt="TrueNAS OptiPlex Upgrade" />
+      <div class="position-card">
+        <div class="position-card-top"><span class="position-title">Entry #3 · 8.16.25</span></div>
+        <p class="position-desc">Expanding the homelab with Pi-hole, a new mini PC, and self-hosted applications.</p>
+        <a href="homelab-entry-3.html" class="btn btn-ghost">Read entry →</a>
       </div>
-      <div class="img-wrap">
-        <img src="optimized/IMG_2106.JPG" alt="TrueNAS OptiPlex Upgrade" />
-        </div>
-    </div>
-    <div class="summary">
-         <p>For starters, I added additional hard drives to my TrueNAS OptiPlex for more storage. This is important because it allowed me to replicate my important photos
-      to one of the backup drives in case my main photo drive failed. The other drive I added was used to store my media for my Jellyfin server.
-      </p>
-      <p>I have so many hard drives and SSDs because when I used to play on gaming consoles, I bought myself external storage drives. Now that I mainly play
-        on PC, I don't use them anymore. So, I wiped the information off of the drives and took them out of their plastic cases so I could put them directly 
-      into the server. This will allow data to transfer more efficiently than through a USB connection. I checked the spin cycles on the drives to ensure that 
-    they could be used for a long time. This is important because SSDs are very expensive today...</p>
+      <div class="position-card">
+        <div class="position-card-top"><span class="position-title">Entry #2 · 8.7.25</span></div>
+        <p class="position-desc">Repurposing a laptop as a TrueNAS server and learning about network-attached storage.</p>
+        <a href="homelab-entry-2.html" class="btn btn-ghost">Read entry →</a>
       </div>
-
-    <div class="img-wrap">
-    <img src="optimized/IMG_1834.jpg" alt="Ram Upgrade" />
-    </div>
-    <div class="image-row">  
-    <div class="img-wrap">
-      <img src="optimized/IMG_1835.jpg" alt="Ram Upgrade" />
-      </div>
-      <div class="img-wrap">
-        <img src="optimized/IMG_1836.jpg" alt="Ram Upgrade" />
-      </div>
-    </div>
-    <div class="summary">
-      <p>Secondly, I upgraded the RAM inside my Proxmox server and my HP Mini PC. I received the RAM from a friend and thought it would be great for my homelab!</p>
-      <p>For my Proxmox server, I now have 32GB DDR4 RAM and I have 16GB DDR4 RAM in my HP Mini PC.</p>
-    </div>
-
-    <div class="img-wrap">
-      <img src="optimized/IMG_1920.jpg" alt="Proxmox Backup Server" />
-      </div>
-      <div class="summary">
-        <p>Thirdly, I set up a Proxmox Backup Server (PBS) to back up my Proxmox server. This is important because it allows me to back up my virtual
-           machines and containers in case something goes wrong with my Proxmox server. I set up the PBS on my HP Mini PC and connected it to my Proxmox 
-           server. Now, I can back up my virtual machines and containers to the PBS and restore them if needed. </p>
-      </div>
-
-    <div class="img-wrap">
-      <img src="optimized/mediastack.jpg" alt="Media Stack" />
-    </div>
-    
-
-    <div class="summary">
-      <p>Lastly, I deployed a few new applications to my homelab. I deployed Immich, a self-hosted photo management application, Jellyfin, a self-hosted 
-        media server, and a few other applications. I learned that I could run multiple applications inside a docker-compose file. This made deploying
-      and managing them much easier.</p>
-      <p>Immich is a great application because it allows me to manage my photos in one place. It also allows me to back up my photos from my phone and 
-        computer to my homelab. Then, I could access all my photos from anywhere and free up space on my phone!</p>
-      <p>Jellyfin is a great application because it allows me to stream my owned media from my homelab to any device in my home. 
-        It also allows me to organize my media library and create playlists.</p>
-      <p>Overall, I am very happy with the progress I've made. Just recently, I've secured a deal with a friend that would allow me to upgrade the storage
-        of my TrueNAS server even more! I also plan on setting up Nginx Proxy Manager to manage my applications easier and to finally make HomeAssistant useful. 
-      </p>
-      </div>
-  </div>
-
-
-  <hr class="divider" />
-
-  <div class="section">
-    <p class="section-label">1.7.26</p>
-    <div class="img-wrap">
-      <img src="optimized/IMG_8065.jpeg" alt="OptiPlex additional hardware" />
-      </div>
-    <div class="summary">
-      <p>Coming home for winter break allowed me to work on my homelab more. Not only did I have more free time to tinkers and mess around with it, but I also couldn't 
-        virtually access my homelab from school. However, this would soon change.</p>
-      <p>I decided to set up a solution to the problem I had and that was not being able to access my homelab's applications from outside my network. So, I taught myself
-        how to set up a virtual private network (VPN) tunnel. Since I already had a pfSense firewall/router combo, I set up a VPN tunnel so that I could access my homelab from
-        anywhere around the world. Just as long as I was connected to the internet.</p>
-    </div>
-
-
-    <div class="img-wrap">
-      <img src="optimized/IMG_7983.jpeg" alt="Proxmox server setup" />
-      </div>
-    <div class="summary">
-        <p>After setting up the VPN, I wanted to start a Proxmox server for myself. This is because for the holidays, I received parts for me to build myself a PC and no longer had
-          a use for the laptop I was currently using.</p>
-        <p>I loaded the Proxmox ISO onto a USB drive and installed it on my old gaming laptop. From there, I configured the server and could access it remotely via its GUI. From there,
-          I have a few virtual machines running on the server. I converted one of the servers into a Minecraft server so that I could have that up and running again. I have uses
-          for the other servers but will slowly be working on them.
-        </p>
-      </div>
-
-    <div class="img-wrap">
-      <img src="optimized/IMG_7992.jpeg" alt="OptiPlex additional hardware" />
-      </div>
-    <div class="summary">
-      <p>Additionally, I went to a hardware surplus store and scored myself a Dell OptiPlex for a good price. I only had to supply my own SSD and it was up and running!</p>
-      <p>I swapped out the old TrueNAS server and replaced it with the OptiPlex. Getting it set up was straightforward since I went through all the steps previously. The only difference 
-        was that I had an additional hard drive to set up for storage.</p>
-        <p>This additional hard drive allowed me to start using my applications. For example I taught myself how to set up a ZFS pool so I can add media to the drive while also
-          connecting the drive to my Jellyfin server. This allowed me to start streaming the media I owned to my devices.
-        </p>
-      <p>Adding this extra machine to my network required me to upgrade my network switch to accommodate the additional device. I invested in a layer 3 switch to improve
-        network performance. This also allows me in the future to set up VLANs and isolate my network traffic for security purposes. However, I will learn that in the upcoming future.
-      </p>
-    </div>
-  </div>
-
-
-  <hr class="divider" />
-
-  <div class="section">
-    <p class="section-label">8.16.25</p>
-    <div class="img-wrap">
-      <img src="optimized/IMG_5482.jpeg" alt="Homelab router and switch installation" />
-    </div>
-    <div class="summary">
-      <p>Shout out to:</p>
-      <ul>
-        <li><a href="https://www.youtube.com/@Ardens.">Ardens</a> for the inspiration on what to self-host.</li>
-        <li><a href="https://www.youtube.com/@HardwareHaven">HardwareHaven</a> for helpful guides on how to find and salvage computers and hardware.</li>
-        <li><a href="https://www.youtube.com/channel/UCl2mFZoRqjw_ELax4Yisf6w">Louis Rossmann</a> for his incredible FUTO guide.</li>
-      </ul>
-      <p>If it weren't for these creators, I wouldn't have been able to build my homelab.</p>
-      <p>I took about a week doing research on what I could do to upgrade my already growing homelab. I discovered these YouTube channels and found inspiration through all of them.</p>
-      <p>I first went out and bought more ethernet cables for my network switch to add more ports for my devices. I also had a Raspberry Pi 5 laying around and learned from Louis Rossmann's FUTO guide that I could set it up to run Pi-hole, a network-wide ad blocker.</p>
-      <p>The Lenovo Mini PC continued running a Minecraft Paper server. I want to get mods running on it but need to learn how to get them working on a small device like the Mini PC.</p>
-      <p>Taking inspiration from HardwareHaven, I bought an HP Mini PC on eBay, upgraded the RAM to 8GB, made it a Ubuntu server, and installed Docker Compose. Some containers I set up to start:</p>
-      <ul>
-        <li>Home Assistant</li>
-        <li>Portainer</li>
-        <li>Uptime Kuma</li>
-      </ul>
-      <p>Lastly, I found a stand for my Lenovo Mini PC to keep it upright. Everything fit perfectly on top of the TrueNAS server. Things are going great!</p>
-    </div>
-  </div>
-
-  <hr class="divider" />
-
-  <div class="section">
-    <p class="section-label">8.7.25</p>
-    <div class="img-wrap">
-      <img src="optimized/IMG_5415.jpeg" alt="Tinkering with computer hardware" />
-    </div>
-    <div class="summary">
-      <p>I taught myself how to image a new operating system onto a computer to repurpose it for my homelab. I discovered Network Attached Storage (NAS) and how it can be used to store and share files across a network. I took the 500GB hard drive from the Lenovo Mini PC and taught myself how to set it up through TrueNAS.</p>
-      <p>I successfully hooked TrueNAS up to the salvaged laptop and connected to the GUI from my network. Here I learned how to create storage disks, datasets, pools, shares, and most importantly, data protection. TrueNAS made sharing storage much easier — not only via SMB but also via NFS.</p>
-      <p>However, I ran into a problem: I couldn't close the laptop lid or the computer would shut down, or the screen text would burn into the display. So I taught myself how to pop open the hood and disconnect the screen power from the motherboard.</p>
-    </div>
-
-    <div class="img-wrap">
-      <img src="optimized/IMG_5423.jpeg" alt="Popping open the hood" />
-    </div>
-    <div class="summary">
-      <p>Popping open the hood helped me understand how the inside of a laptop is laid out. I learned the laptop had an M.2 drive for extra storage, and that laptop CPUs are usually soldered to the motherboard. Disconnecting the display saved the screen from burn-in and also conserved energy.</p>
-    </div>
-
-    <div class="img-wrap">
-      <img src="optimized/IMG_5425.jpeg" alt="Operating while hood is closed" />
-    </div>
-    <div class="summary">
-      <p>This allowed my first complete server to stay on with the screen off. Now I could access it from my personal laptop via SSH or the TrueNAS GUI.</p>
-    </div>
-  </div>
-
-  <hr class="divider" />
-
-  <div class="section">
-    <p class="section-label">8.6.25</p>
-    <div class="img-wrap">
-      <img src="optimized/IMG_5393.jpeg" alt="Early homelab setup" />
-    </div>
-    <div class="summary">
-      <p>The start of my homelab journey...</p>
-      <p>I decided to start a homelab after I was gifted a Lenovo Mini PC. At first I just wanted to run a Minecraft server for my college friends, but this quickly introduced me to the world of self-hosting.</p>
-      <p>In the image: a wired keyboard and mouse, the Lenovo Mini PC, a small layer 2 network switch, a Raspberry Pi 5, and a 500GB hard drive salvaged from another laptop. I taught myself how to upgrade the Lenovo from Windows 10 to Windows 11 by bypassing the CPU requirements via command prompt. I also set up the hard drive as a shared network drive using SMB and got Raspberry Pi OS running on the Pi.</p>
-      <p>I quickly got hooked on self-hosting and started exploring different services and hardware options at various price points.</p>
-      <p>My homelab is a work in progress, but I'm excited to see where it goes!</p>
-    </div>
-  </div>
-
-  <!-- <hr class="divider" />
-
-  <div class="section">
-    <p class="section-label">Hardware · As of 1.7.26</p>
-    <div class="two-col">
-      <div class="two-col-card">
-        <h3>Server Hardware</h3>
-        <ul>
-          <li>32GB RAM for running multiple VMs</li>
-          <li>1TB NVMe SSD for fast storage</li>
-          <li>Multiple HDDs for data storage</li>
-        </ul>
-      </div>
-      <div class="two-col-card">
-        <h3>Virtualization</h3>
-        <ul>
-          <li>Proxmox VE hypervisor</li>
-          <li>Multiple virtual machines</li>
-          <li>Network isolation and VLANs</li>
-        </ul>
+      <div class="position-card">
+        <div class="position-card-top"><span class="position-title">Entry #1 · 8.6.25</span></div>
+        <p class="position-desc">The start of my homelab journey with a Lenovo Mini PC, Raspberry Pi, and shared storage.</p>
+        <a href="homelab-entry-1.html" class="btn btn-ghost">Read entry →</a>
       </div>
     </div>
   </div>
-
-  <hr class="divider" />
-
-  <div class="section">
-    <p class="section-label">Services &amp; Applications · As of 1.7.26</p>
-    <div class="two-col">
-      <div class="two-col-card">
-        <h3>Productivity</h3>
-        <ul>
-          <li>Nextcloud for file syncing</li>
-        </ul>
-      </div>
-      <div class="two-col-card">
-        <h3>Networking &amp; Security</h3>
-        <ul>
-          <li>Pi-hole for network-wide ad blocking</li>
-          <li>pfSense firewall and routing</li>
-          <li>VPN server for secure remote access</li>
-        </ul>
-      </div>
-    </div>
-    <div class="summary">
-      <p>I also run a Minecraft server for friends and a Jellyfin server for my owned media.</p>
-    </div>
-  </div> -->
 
   <footer>
     &copy; 2026 Matt Cleary
   </footer>
-
-  <dialog class="lightbox" aria-label="Enlarged image">
-    <button class="lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
-    <img class="lightbox-image" alt="" />
-  </dialog>
-
-  <script>
-    const lightbox = document.querySelector(".lightbox");
-    const lightboxImage = lightbox.querySelector(".lightbox-image");
-    const lightboxClose = lightbox.querySelector(".lightbox-close");
-
-    document.querySelectorAll(".section .img-wrap img").forEach((image) => {
-      image.tabIndex = 0;
-      image.setAttribute("role", "button");
-      image.setAttribute("aria-label", `Enlarge image: ${image.alt}`);
-
-      const openLightbox = () => {
-        lightboxImage.src = image.currentSrc || image.src;
-        lightboxImage.alt = image.alt;
-        lightbox.showModal();
-      };
-
-      image.addEventListener("click", openLightbox);
-      image.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          openLightbox();
-        }
-      });
-    });
-
-    lightboxClose.addEventListener("click", () => lightbox.close());
-    lightbox.addEventListener("click", (event) => {
-      if (event.target === lightbox) lightbox.close();
-    });
-  </script>
-
 </body>
 </html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entry #2 · 8.7.25 — Homelab Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="/">Matt Cleary</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="homelab.html">Homelab Project</a></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>Entry #2 · 8.7.25</h1>
+      <a class="btn btn-solid" href="homelab.html">All homelab entries</a>
+    </div>
+  </div>
+  <hr class="divider" />
+  <div class="section">
+    <div class="img-wrap">
+      <img src="optimized/IMG_5415.jpeg" alt="Tinkering with computer hardware" />
+    </div>
+    <div class="summary">
+      <p>I taught myself how to image a new operating system onto a computer to repurpose it for my homelab. I discovered Network Attached Storage (NAS) and how it can be used to store and share files across a network. I took the 500GB hard drive from the Lenovo Mini PC and taught myself how to set it up through TrueNAS.</p>
+      <p>I successfully hooked TrueNAS up to the salvaged laptop and connected to the GUI from my network. Here I learned how to create storage disks, datasets, pools, shares, and most importantly, data protection. TrueNAS made sharing storage much easier — not only via SMB but also via NFS.</p>
+      <p>However, I ran into a problem: I couldn't close the laptop lid or the computer would shut down, or the screen text would burn into the display. So I taught myself how to pop open the hood and disconnect the screen power from the motherboard.</p>
+    </div>
+    <div class="img-wrap">
+      <img src="optimized/IMG_5423.jpeg" alt="Popping open the hood" />
+    </div>
+    <div class="summary">
+      <p>Popping open the hood helped me understand how the inside of a laptop is laid out. I learned the laptop had an M.2 drive for extra storage, and that laptop CPUs are usually soldered to the motherboard. Disconnecting the display saved the screen from burn-in and also conserved energy.</p>
+    </div>
+    <div class="img-wrap">
+      <img src="optimized/IMG_5425.jpeg" alt="Operating while hood is closed" />
+    </div>
+    <div class="summary">
+      <p>This allowed my first complete server to stay on with the screen off. Now I could access it from my personal laptop via SSH or the TrueNAS GUI.</p>
+    </div>
+  </div>
+  <footer>&copy; 2026 Matt Cleary</footer>
+  <dialog class="lightbox" aria-label="Enlarged image">
+    <button class="lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
+    <img class="lightbox-image" alt="" />
+  </dialog>
+  <script src="homelab-lightbox.js"></script>
+</body>
+</html>

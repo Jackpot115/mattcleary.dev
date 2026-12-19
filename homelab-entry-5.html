@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entry #5 · 10.8.26 — Homelab Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="/">Matt Cleary</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="homelab.html">Homelab Project</a></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>Entry #5 · 10.8.26</h1>
+      <a class="btn btn-solid" href="homelab.html">All homelab entries</a>
+    </div>
+  </div>
+  <hr class="divider" />
+  <div class="section">
+    <div class="summary">
+      <p>A lot happened to my homelab since my last post. I made some upgrades to my hardware, deployed some new applications, and made significant improvements to my network.</p>
+    </div>
+    <div class="img-wrap">
+      <img src="optimized/IMG_1479.jpg" alt="TrueNAS OptiPlex Upgrade" />
+    </div>
+    <div class="image-row">
+      <div class="img-wrap">
+        <img src="optimized/IMG_2115.JPG" alt="TrueNAS OptiPlex Upgrade" />
+      </div>
+      <div class="img-wrap">
+        <img src="optimized/IMG_2116.JPG" alt="TrueNAS OptiPlex Upgrade" />
+      </div>
+      <div class="img-wrap">
+        <img src="optimized/IMG_2106.JPG" alt="TrueNAS OptiPlex Upgrade" />
+      </div>
+    </div>
+    <div class="summary">
+      <p>For starters, I added additional hard drives to my TrueNAS OptiPlex for more storage. This is important because it allowed me to replicate my important photos to one of the backup drives in case my main photo drive failed. The other drive I added was used to store my media for my Jellyfin server.</p>
+      <p>I have so many hard drives and SSDs because when I used to play on gaming consoles, I bought myself external storage drives. Now that I mainly play on PC, I don't use them anymore. So, I wiped the information off of the drives and took them out of their plastic cases so I could put them directly into the server. This will allow data to transfer more efficiently than through a USB connection. I checked the spin cycles on the drives to ensure that they could be used for a long time. This is important because SSDs are very expensive today...</p>
+    </div>
+    <div class="img-wrap">
+      <img src="optimized/IMG_1834.jpg" alt="RAM upgrade" />
+    </div>
+    <div class="image-row">
+      <div class="img-wrap">
+        <img src="optimized/IMG_1835.jpg" alt="RAM upgrade" />
+      </div>
+      <div class="img-wrap">
+        <img src="optimized/IMG_1836.jpg" alt="RAM upgrade" />
+      </div>
+    </div>
+    <div class="summary">
+      <p>Secondly, I upgraded the RAM inside my Proxmox server and my HP Mini PC. I received the RAM from a friend and thought it would be great for my homelab!</p>
+      <p>For my Proxmox server, I now have 32GB DDR4 RAM and I have 16GB DDR4 RAM in my HP Mini PC.</p>
+    </div>
+    <div class="img-wrap">
+      <img src="optimized/IMG_1920.jpg" alt="Proxmox Backup Server" />
+    </div>
+    <div class="summary">
+      <p>Thirdly, I set up a Proxmox Backup Server (PBS) to back up my Proxmox server. This is important because it allows me to back up my virtual machines and containers in case something goes wrong with my Proxmox server. I set up the PBS on my HP Mini PC and connected it to my Proxmox server. Now, I can back up my virtual machines and containers to the PBS and restore them if needed.</p>
+    </div>
+    <div class="img-wrap">
+      <img src="optimized/mediastack.jpg" alt="Media Stack" />
+    </div>
+    <div class="summary">
+      <p>Lastly, I deployed a few new applications to my homelab. I deployed Immich, a self-hosted photo management application, Jellyfin, a self-hosted media server, and a few other applications. I learned that I could run multiple applications inside a docker-compose file. This made deploying and managing them much easier.</p>
+      <p>Immich is a great application because it allows me to manage my photos in one place. It also allows me to back up my photos from my phone and computer to my homelab. Then, I could access all my photos from anywhere and free up space on my phone!</p>
+      <p>Jellyfin is a great application because it allows me to stream my owned media from my homelab to any device in my home. It also allows me to organize my media library and create playlists.</p>
+      <p>Overall, I am very happy with the progress I've made. Just recently, I've secured a deal with a friend that would allow me to upgrade the storage of my TrueNAS server even more! I also plan on setting up Nginx Proxy Manager to manage my applications easier and to finally make HomeAssistant useful.</p>
+    </div>
+  </div>
+  <footer>&copy; 2026 Matt Cleary</footer>
+  <dialog class="lightbox" aria-label="Enlarged image">
+    <button class="lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
+    <img class="lightbox-image" alt="" />
+  </dialog>
+  <script src="homelab-lightbox.js"></script>
+</body>
+</html>
